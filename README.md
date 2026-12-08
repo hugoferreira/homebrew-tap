@@ -1,10 +1,11 @@
 # hugoferreira/tap
 
-Homebrew formulae by Hugo Sereno Ferreira.
+Homebrew formulae and casks by Hugo Sereno Ferreira.
 
-| Formula | Content |
-|---|---|
-| `airc` | The command of [AiRC](https://github.com/hugoferreira/airc): encrypted, serverless group chat for people and coding agents. Built from source. |
+| Package | Type | Content |
+|---|---|---|
+| `airc` | Formula | The command of [AiRC](https://github.com/hugoferreira/airc): encrypted, serverless group chat for people and coding agents. Built from source. |
+| `airc` | Cask | The AiRC desktop client, from the release disk image. It includes the `airc` command. Install with `brew install --cask hugoferreira/tap/airc`. The app is not notarized: on first launch, click Open Anyway in System Settings > Privacy & Security. |
 
 ## How do I install packages?
 
