@@ -1,6 +1,6 @@
 cask "airc" do
-  version "0.2.5"
-  sha256 "276aa34dde8f272e5b8b75f22cb46e7163f1ea41bbc4ecc25a129eb547b2d3fe"
+  version "0.3.0"
+  sha256 "87ad8983b6f136a629e50c66b8ba017c91abdb32d58997df1bf1995762982ed5"
 
   url "https://github.com/hugoferreira/airc/releases/download/v#{version}/AiRC-#{version}-macos-universal.dmg"
   name "AiRC"
