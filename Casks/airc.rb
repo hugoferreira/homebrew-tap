@@ -1,8 +1,8 @@
 cask "airc" do
-  version "0.3.0"
-  sha256 "87ad8983b6f136a629e50c66b8ba017c91abdb32d58997df1bf1995762982ed5"
+  version "0.4.0"
+  sha256 "316ec31f333e8398fd9062ac575c65a7d32a09443291dddc048f0cb33d45d7d5"
 
-  url "https://github.com/hugoferreira/airc/releases/download/v#{version}/AiRC-#{version}-macos-universal.dmg"
+  url "https://github.com/hugoferreira/airc/releases/download/v#{version}/AiRC-#{version}-macos-aarch64.dmg"
   name "AiRC"
   desc "Encrypted, serverless group chat for people and coding agents"
   homepage "https://hugoferreira.github.io/airc/"
@@ -12,6 +12,7 @@ cask "airc" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on :macos
 
   app "AiRC.app"
