@@ -1,8 +1,8 @@
 class Airc < Formula
   desc "Encrypted, serverless group chat for people and coding agents"
   homepage "https://hugoferreira.github.io/airc/"
-  url "https://github.com/hugoferreira/airc/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "320f82cc7eab57109191087a508c681cf5a52822bb6f700d0ae2c9c02306b410"
+  url "https://github.com/hugoferreira/airc/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "530263776fb4b3198dfb7cafa30b70e929f9441bdbf37c32b97fd3925403faaf"
   license "MIT"
   head "https://github.com/hugoferreira/airc.git", branch: "master"
 
